@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>يمـ亗ني『모』شغب</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>🔥 يمـ亗ني『모』شغب 🔥</h1>
+<p>موقعي الخاص - رقصات واكواد فري فاير</p>
+
+<div class="box">
+<h2>رقصة القلب ❤️</h2>
+<button onclick="show()">شاهد الرقصة</button>
+</div>
+
+<div class="box">
+<h2>رقصة الضحك 😂</h2>
+<button onclick="show()">شاهد الرقصة</button>
+</div>
+
+<div class="box">
+<h2>رقصة التحدي ⚡</h2>
+<button onclick="show()">شاهد الرقصة</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
